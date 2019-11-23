@@ -4,7 +4,7 @@
 
 ![Kubernetes flow diagram](https://github.com/VigneshEswaramurthi/Learning-on-Kubernetes/blob/master/KubernetesflowDiagram.png)
 
-**They are two types of using AKS**
+**They are two types of configure the AKS in azure portal**
 * Azure CLI
 * Azure Portal
 
